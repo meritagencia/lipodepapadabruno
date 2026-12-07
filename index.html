@@ -657,17 +657,17 @@
         <p class="modal-subtitle">Preencha os campos abaixo para que nossa equipe entre em contato e encontre o melhor horário para você.</p>
       </div>
 
-      <form id="lead-form" class="modal-form">
+      <form id="lead-form" class="modal-form" autocomplete="off">
         <!-- Nome -->
         <div class="form-group">
           <label for="lead-name" class="form-label">Seu Nome Completo <span class="required">*</span></label>
-          <input type="text" id="lead-name" name="name" class="form-input" placeholder="Ex: Maria Silva" required autocomplete="name">
+          <input type="text" id="lead-name" name="name" class="form-input" placeholder="Ex: Maria Silva" required autocomplete="off">
         </div>
 
         <!-- WhatsApp -->
         <div class="form-group">
           <label for="lead-phone" class="form-label">WhatsApp (com DDD) <span class="required">*</span></label>
-          <input type="tel" id="lead-phone" name="phone" class="form-input" placeholder="(66) 99988-9988" required autocomplete="tel" maxlength="15">
+          <input type="tel" id="lead-phone" name="phone" class="form-input" placeholder="(66) 99988-9988" required autocomplete="off" maxlength="15">
         </div>
 
         <!-- Idade -->
